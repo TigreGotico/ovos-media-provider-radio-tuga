@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.0.1a3](https://github.com/TigreGotico/ovos-media-provider-radio-tuga/tree/0.0.1a3) (2026-12-07)
+
+[Full Changelog](https://github.com/TigreGotico/ovos-media-provider-radio-tuga/compare/0.0.1a2...0.0.1a3)
+
+**Merged pull requests:**
+
+- fix: allow ovos-plugin-manager 3 [\#4](https://github.com/TigreGotico/ovos-media-provider-radio-tuga/pull/4) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.0.1a2](https://github.com/TigreGotico/ovos-media-provider-radio-tuga/tree/0.0.1a2) (2026-08-13)
 
 [Full Changelog](https://github.com/TigreGotico/ovos-media-provider-radio-tuga/compare/bfa3e62a222b61ecc1f7a868faff2231c7531152...0.0.1a2)
