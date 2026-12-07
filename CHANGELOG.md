@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.0.1a4](https://github.com/TigreGotico/ovos-media-provider-radio-tuga/tree/0.0.1a4) (2026-12-07)
+
+[Full Changelog](https://github.com/TigreGotico/ovos-media-provider-radio-tuga/compare/0.0.1a3...0.0.1a4)
+
+**Closed issues:**
+
+- CI installs dependencies from git branches [\#5](https://github.com/TigreGotico/ovos-media-provider-radio-tuga/issues/5)
+
+**Merged pull requests:**
+
+- ci: install the dependencies from PyPI, not from git branches [\#7](https://github.com/TigreGotico/ovos-media-provider-radio-tuga/pull/7) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.0.1a3](https://github.com/TigreGotico/ovos-media-provider-radio-tuga/tree/0.0.1a3) (2026-12-07)
 
 [Full Changelog](https://github.com/TigreGotico/ovos-media-provider-radio-tuga/compare/0.0.1a2...0.0.1a3)
