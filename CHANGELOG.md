@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.0.1a5](https://github.com/TigreGotico/ovos-media-provider-radio-tuga/tree/0.0.1a5) (2026-12-22)
+
+[Full Changelog](https://github.com/TigreGotico/ovos-media-provider-radio-tuga/compare/0.0.1a4...0.0.1a5)
+
+**Closed issues:**
+
+- release\_workflow.yml does not publish: secrets: inherit gives an empty PYPI\_TOKEN [\#8](https://github.com/TigreGotico/ovos-media-provider-radio-tuga/issues/8)
+
+**Merged pull requests:**
+
+- fix\(ci\): pass PYPI\_TOKEN by name to the release workflow [\#9](https://github.com/TigreGotico/ovos-media-provider-radio-tuga/pull/9) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.0.1a4](https://github.com/TigreGotico/ovos-media-provider-radio-tuga/tree/0.0.1a4) (2026-12-07)
 
 [Full Changelog](https://github.com/TigreGotico/ovos-media-provider-radio-tuga/compare/0.0.1a3...0.0.1a4)
