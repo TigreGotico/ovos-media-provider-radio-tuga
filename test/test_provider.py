@@ -81,3 +81,11 @@ def test_search_swallows_errors():
     prov = RadioTugaMediaProvider()
     prov.stations = [{"stream": "x"}]  # missing "name" -> KeyError caught
     assert prov.search(Signals(medium=MediaType.RADIO, title="x")) == []
+
+
+def test_known_names_are_the_full_names_of_the_catalog():
+    provider = RadioTugaMediaProvider()
+    names = provider.known_names("es-ES")
+    assert "Antena 1" in names
+    assert len(names) == len(provider.stations)
+    assert names == provider.known_names("pt-PT")

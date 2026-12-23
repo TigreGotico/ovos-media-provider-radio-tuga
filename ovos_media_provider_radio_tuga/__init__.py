@@ -64,6 +64,10 @@ class RadioTugaMediaProvider(MediaProvider):
                        stream_mode=StreamMode.CONTINUOUS,
                        match_confidence=max(0.0, min(1.0, confidence)))
 
+    def known_names(self, lang: str) -> List[str]:
+        """The names of the stations, the same ones in each language."""
+        return [station["name"] for station in self.stations]
+
     def search(self, signals: Signals, lang: str = "en-us", *,
                supported_playback_types: Optional[Set[str]] = None,
                blocked_genres: Optional[Set[str]] = None,
