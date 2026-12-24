@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.0.1a6](https://github.com/TigreGotico/ovos-media-provider-radio-tuga/tree/0.0.1a6) (2026-12-24)
+
+[Full Changelog](https://github.com/TigreGotico/ovos-media-provider-radio-tuga/compare/0.0.1a5...0.0.1a6)
+
+**Merged pull requests:**
+
+- ci: run the push workflows only on dev and master [\#10](https://github.com/TigreGotico/ovos-media-provider-radio-tuga/pull/10) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.0.1a5](https://github.com/TigreGotico/ovos-media-provider-radio-tuga/tree/0.0.1a5) (2026-12-22)
 
 [Full Changelog](https://github.com/TigreGotico/ovos-media-provider-radio-tuga/compare/0.0.1a4...0.0.1a5)
