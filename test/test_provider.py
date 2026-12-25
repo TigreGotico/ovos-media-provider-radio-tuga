@@ -81,3 +81,16 @@ def test_search_swallows_errors():
     prov = RadioTugaMediaProvider()
     prov.stations = [{"stream": "x"}]  # missing "name" -> KeyError caught
     assert prov.search(Signals(medium=MediaType.RADIO, title="x")) == []
+
+
+def test_the_work_has_the_country_of_the_broadcaster():
+    from mediavocab import Work
+    from mediavocab.text.compare import work_hash
+
+    work = RadioTugaMediaProvider._station_to_release(load_stations()[0], 1.0).work
+    slots = {"production_country", "publication_country", "broadcaster_country"}
+    expected = Work(**work.model_dump(exclude=slots), broadcaster_country="PT")
+
+    assert work == expected
+    assert work.model_dump() == expected.model_dump()
+    assert work_hash(work) == work_hash(expected)
