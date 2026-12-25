@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.0.1a7](https://github.com/TigreGotico/ovos-media-provider-radio-tuga/tree/0.0.1a7) (2026-12-25)
+
+[Full Changelog](https://github.com/TigreGotico/ovos-media-provider-radio-tuga/compare/0.0.1a6...0.0.1a7)
+
+**Merged pull requests:**
+
+- fix: write one country field [\#11](https://github.com/TigreGotico/ovos-media-provider-radio-tuga/pull/11) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.0.1a6](https://github.com/TigreGotico/ovos-media-provider-radio-tuga/tree/0.0.1a6) (2026-12-24)
 
 [Full Changelog](https://github.com/TigreGotico/ovos-media-provider-radio-tuga/compare/0.0.1a5...0.0.1a6)
